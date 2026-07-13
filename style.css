@@ -109,8 +109,6 @@ nav{
 }
 
 
-
-
 .speaker-left{
   display: flex;
   justify-content: space-around;
@@ -147,9 +145,6 @@ padding: 8px;
 border-radius:10px ;
 padding: 8px;
 }
-
-
-
 
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -315,10 +310,6 @@ text-decoration: none;
 }
 
   
-
-
-
-
 
 
 .faq-section {
